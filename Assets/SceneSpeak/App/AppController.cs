@@ -384,7 +384,7 @@ namespace SceneSpeak.App
             var folder = Path.GetDirectoryName(Path.GetFullPath(file));
             foreach (var line in File.ReadAllLines(file).Select(l => l.Trim()).Where(l => l != "" && l[0] != '#'))
             {
-                var w = line.Split(' '); Debug.Log("[demo] " + DateTimeOffset.UtcNow.ToUnixTimeMilliseconds() + " " + line);
+                var w = line.Split(' '); UnityEngine.Debug.Log("[demo] " + DateTimeOffset.UtcNow.ToUnixTimeMilliseconds() + " " + line);
                 if (w[0] == "@shot") { SteadyFrameRate.Full = true; yield return new WaitForSeconds(1.5f); ScreenCapture.CaptureScreenshot(Path.Combine(folder, w[1])); yield return new WaitForSeconds(0.5f); SteadyFrameRate.Full = false; }
                 else if (w[0] == "@wait") yield return new WaitForSeconds(float.Parse(w[1], System.Globalization.CultureInfo.InvariantCulture));
                 else if (w[0] == "@look") { Orbit.Yaw = float.Parse(w[1]); Orbit.Pitch = float.Parse(w[2]); }
