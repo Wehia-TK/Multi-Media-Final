@@ -116,5 +116,5 @@ InitTestScene*.unity*
 # Too large for GitHub (190 MB). Tools/SpeechHelper/get-whisper.ps1 downloads it.
 /[Aa]ssets/StreamingAssets/Whisper/*.bin
 
-# The hand-in package, assembled from the files above
-/Submission/
+# The copy of this project inside the hand-in package
+/Submission/Unity_Project/

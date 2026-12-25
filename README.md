@@ -8,6 +8,10 @@ Build a 3D scene by describing it. Type or say "build a city at night" or "surro
 - [Guide: every keyword and object](docs/GUIDE.md)
 - [Design notes](docs/design.md)
 
+## Paper, slides and demo
+
+The hand-in files are in [Submission](Submission): the [paper](Submission/Paper.pdf), the [slides](Submission/Presentation.pptx), the [demo video](Submission/Demo.mp4) and the [team contributions](Submission/README.md#team). The `Unity_Project` folder that its README mentions is this repository. A [ready-to-run Windows app](https://github.com/Wehia-TK/Multi-Media-Final/releases/tag/v1.0) needs no Unity.
+
 ## Run it
 
 **Windows app.** Open `Builds/SceneSpeak/SceneSpeak.exe`. Nothing to install. (The `Builds` folder isn't in Git; build it as below or share it as a zip.)
