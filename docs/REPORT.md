@@ -1,6 +1,6 @@
 # SceneSpeak: building structured 3D scenes from language
 
-Multimedia final project, December 2026. Team: *add the five names here*.
+Multimedia final project, December 2026. Team: Yehia Tarek (221001797), Ibrahim Mohamed (221004567), Martin Medhat (221006481) and Kareem Islam Yakout (221005088).
 
 ## 1. Problem
 
@@ -221,7 +221,7 @@ A city of 100 buildings has too many triangles for integrated graphics if every 
 - **Voice (64 sentences).** Read by synthetic Windows voices, scaled to five loudness levels, mixed with noise, and passed through the app's detection, cleaning, recognition and repair code. Twenty of them are about lanes, lakes, castles and the other additions of 24 December.
 - **Latency and frame rate.** Measured in the built Windows app in a 1920 x 991 window on an Intel Core i7-11800H with 16 GB RAM and Windows 11. The app rendered on the integrated Intel UHD Graphics, and the language model ran on the processor.
 
-An object is *consistent* if its relationship holds, it is supported, it is inside the build area and it overlaps nothing.
+An object is *consistent* if its relationship holds, it is supported, it is inside the build area and it overlaps nothing. The relationship is judged by the same `RelationChecker` the solver uses, so the figures show that the solver always finds a valid position by its own definition, not that people would agree with every relationship.
 
 ### 5.2 Command success
 
