@@ -1,0 +1,3 @@
+method,requested,placed,relation_ok,supported,overlapping,consistent,after_edit_total,after_edit_ok,mean_ms,p95_ms
+Fixed offset,600,600,530,532,370,204,600,188,1.056,1.599
+Solver,600,600,600,600,0,600,600,600,1.479,2.179

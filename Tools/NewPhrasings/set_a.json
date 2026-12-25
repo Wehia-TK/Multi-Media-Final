@@ -1,0 +1,110 @@
+{
+ "surround": [
+  "I need three more chairs at that table please.",
+  "Add at least three blue chairs to that dining table.",
+  "Can I put three extra chairs on the table?",
+  "Hey editor, let's have three more chairs sitting at that table."
+ ],
+ "flip": [
+  "Put that table upside down, please!",
+  "Flip the table over right now.",
+  "Can you turn the table over?",
+  "Oh dear, make the table sit backwards."
+ ],
+ "tip": [
+  "\"Lamp, please tilt over to lie on its side.\",",
+  "\"Please rotate the lamp ninety degrees so it rests on its side.\",",
+  "\"Help me turn the lamp down so it is lying sideways.\",",
+  "\"Ah, dear, please tip that lovely lamp over nicely onto its side!\""
+ ],
+ "addplant": [
+  "Put a plant next to the sofa.",
+  "I need one plant beside the sofa.",
+  "Add one plant near the sofa please.",
+  "Can you put a plant by the sofa?"
+ ],
+ "color": [
+  "Change that red sofa to blue, please!",
+  "Make the sofa on the right red instead.",
+  "Please turn the sofa color into red now.",
+  "I want the big sofa next to the table red."
+ ],
+ "bigger": [
+  "Make that lamp on the table bigger, please!",
+  "I need to increase the size of the lamp on the table.",
+  "Can you make the big light on the table even bigger?",
+  "Please help me grow the lamp sitting on the table."
+ ],
+ "smaller": [
+  "Can you make that sofa smaller?",
+  "Please shrink the sofa slightly.",
+  "Could you make the sofa smaller please?",
+  "I'd like to make the sofa smaller."
+ ],
+ "delete": [
+  "Take away the chair.",
+  "Remove that blue chair right there.",
+  "Please delete the chair.",
+  "Get rid of the chair please."
+ ],
+ "moveleft": [
+  "\"Please move the sofa over to the left side!\"",
+  "\"Shift the sofa to the left next to the blue chair.\"",
+  "\"Can you move the sofa on the right to the left?\"",
+  "\"Hey, would you mind sliding that sofa over to the left please?\""
+ ],
+ "swap": [
+  "Swap that table and that sofa please!",
+  "I need the table and the sofa to switch places.",
+  "Can you make the table and the sofa go to different sides?",
+  "Hey, could you put the table and the sofa where they belong?"
+ ],
+ "stack": [
+  "Let me make three cubes stacked up on that table.",
+  "I need you to build a three-cube stack directly on the table.",
+  "Can you please build a stack of three blocks right there on the table?",
+  "Hello, dear, could you make a little tower of three cubes on the table?"
+ ],
+ "replace": [
+  "\"Swap the lamp with a vase on the table!\"",
+  "\"Replace the lamp on the table with a vase immediately.\"",
+  "\"Please put a vase where the lamp is on the table.\"",
+  "\"My dear, could you take that lamp away and put a vase there?\""
+ ],
+ "corner": [
+  "I want to add one plant in that corner.",
+  "Let's place a single potted plant in an empty corner.",
+  "Could you please put one small plant into a corner?",
+  "We need to add one green plant in a corner."
+ ],
+ "clear": [
+  "Take away all the table, lamp, chair, and sofa from here.",
+  "I want to remove every object including the table, lamp, blue chair, and sofa.",
+  "Please delete the table, lamp, chair, and sofa completely from this room.",
+  "Let's get rid of the table with the lamp, the blue chair, and that sofa."
+ ],
+ "face": [
+  "I want to turn the blue chair so it faces the sofa.",
+  "Rotate the blue chair ninety degrees to face the sofa.",
+  "Turn the blue chair around to look at the sofa.",
+  "Please make the blue chair point toward the sofa."
+ ],
+ "book": [
+  "Can we put one book lying on the table please?",
+  "I need to add one book lying on the table now.",
+  "Could you please add one book lying on the table?",
+  "Put one book lying on the table if you can."
+ ],
+ "dup": [
+  "Please make a copy of the blue chair.",
+  "I need to duplicate that blue chair right now.",
+  "Can you please duplicate the blue chair for me?",
+  "Oh dear, could someone please make another one of that blue chair?"
+ ],
+ "livingroom": [
+  "I want more furniture like this lamp, chair, table, and sofa to fill the room.",
+  "Please add shelves, a bookcase, a rug, and curtains to finish the living space.",
+  "Can I add more sofa, table, chair, and lamp so the living room is full?",
+  "Let's get lots of chairs, tables, lamps, and sofas to make the living room complete."
+ ]
+}

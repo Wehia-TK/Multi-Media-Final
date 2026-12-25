@@ -1,0 +1,16 @@
+Spawn: 14/14 (100.0%)
+Spatial: 18/18 (100.0%)
+Edit: 24/24 (100.0%)
+Action: 15/15 (100.0%)
+City: 9/9 (100.0%)
+Scene: 10/10 (100.0%)
+Invalid: 32/32 (100.0%)
+All labelled: 122/122 (100.0%)
+Free phrasings used in development, parser only: 28/28
+Held-out phrasings, parser only: 21/70 (30.0%)
+Held-out phrasings, with local model: 51/70 (72.9%), used for 39, model mean 2983 ms
+Parse: mean 1.79 ms, p95 3.44 ms
+Solve: mean 2.06 ms, p95 9.22 ms
+Spawn: mean 2.26 ms, p95 11.06 ms
+Fixed offset: placed 600/600, consistent 34.0%, overlapping 370, after edits 31.3%
+Solver: placed 600/600, consistent 100.0%, overlapping 0, after edits 100.0%

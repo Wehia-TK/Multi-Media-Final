@@ -1,0 +1,110 @@
+{
+ "surround": [
+  "\"Put at least three more chairs at the table, I'm waiting!\"",
+  "\"I need to add several blue chairs around the table now.\"",
+  "\"Could you place a few more chairs on that table?\"",
+  "\"Add three additional chairs to the table setup immediately.\""
+ ],
+ "flip": [
+  "\"Turn that table upside down!\"",
+  "\"Please flip over the table right now.\", \"Could you invert the table for us?\", \"I need to turn this table over.\", \"Just rotate the table upside down!\"]",
+  "Flip the table upside down!",
+  "Invert the table upside down."
+ ],
+ "tip": [
+  "\"Put that lamp over on its side!\"",
+  "\"Please turn the lamp so it rests flat.\".",
+  "\"Can I make the lamp lie on its side?\".",
+  "\"Toss the lamp onto its side, please.\""
+ ],
+ "addplant": [
+  "Put a plant next to that sofa right now!",
+  "I'd like to add a plant beside the sofa.",
+  "Could we place a plant near the sofa please?",
+  "Add a plant right by the sofa."
+ ],
+ "color": [
+  "\"Make that sofa red, damn it!\"",
+  "\"Let's make the sofa a warm red color.\",\"\"",
+  "\"Please turn the sofa to red for me.\",\"\"",
+  "\"Red paint on the sofa now, please.\""
+ ],
+ "bigger": [
+  "Make the lamp bigger, please.",
+  "Please make the lamp slightly larger.",
+  "Could you just increase the lamp's size?",
+  "Raise the lamp up; I want it bigger."
+ ],
+ "smaller": [
+  "\"I need that sofa reduced in size right now!\"",
+  "\"Please make the sofa slightly smaller for this exhibit.\"",
+  "\"Could you shrink the sofa down to fit better?\"",
+  "\"Make the sofa a bit smaller so it fits.\""
+ ],
+ "delete": [
+  "Take out the chair.",
+  "Remove the blue chair.",
+  "Please delete the blue chair.",
+  "Get rid of the chair."
+ ],
+ "moveleft": [
+  "\"Move that sofa to the left, damn it!\"",
+  "\"Please shift the sofa so it sits on the left side.\"",
+  "\"Could you move the sofa over to the left?\" \"Can you please move the sofa to the left?\"",
+  "\"I need to move the sofa to the left for assembly.\""
+ ],
+ "swap": [
+  "\"Swap the table and sofa!\"",
+  "\"Put the table where the sofa is now!\"",
+  "\"I need to move the table to the sofa's spot!\"",
+  "\"Exchange positions between that table and sofa right now!\""
+ ],
+ "stack": [
+  "Stop wasting time and just make a stack of three cubes!",
+  "We need to construct a neat stack of three cubes now.",
+  "Please create a stack of three cubes before the class starts.",
+  "Get busy building that exact stack of three cubes right away."
+ ],
+ "replace": [
+  "Swap that lamp with a vase right now.",
+  "Let's have a vase take the place of the lamp there.",
+  "Could you put a vase in where the lamp is?",
+  "Replace the lamp on the table with a vase instead."
+ ],
+ "corner": [
+  "Hey editor, add a plant in a corner.",
+  "Put a plant in a corner for display.",
+  "Please add a plant in a corner to our scene.",
+  "Add one plant in a corner to the layout."
+ ],
+ "clear": [
+  "\"Remove the lamp, table, blue chair, and sofa immediately!\"",
+  "\"Delete the lamp, table, blue chair, and sofa so we can display new artifacts.\"",
+  "\"Please erase the lamp, table, blue chair, and sofa to start fresh practice sessions.\"",
+  "\"Take down the lamp, table, blue chair, and sofa right now so I can rebuild.\""
+ ],
+ "face": [
+  "Turn the blue chair to face the sofa.",
+  "Rotate the blue chair so it faces the sofa.",
+  "Please turn the blue chair toward the sofa.",
+  "Spin the blue chair until it faces the sofa."
+ ],
+ "book": [
+  "\"Add a book on that table quickly!\"",
+  "\"Please put a book upon the table there.\"",
+  "\"Can we place a book on the table?\"",
+  "\"Let's add a book sitting on the table.\""
+ ],
+ "dup": [
+  "Copy that chair, hurry up!",
+  "Could I have another one of this chair?",
+  "I'd like to duplicate that chair.",
+  "Duplicate the blue chair for me."
+ ],
+ "livingroom": [
+  "\"Put that table, lamp, blue chair, and sofa together so I can game immediately!\"",
+  "\"Arrange the table, lamp, blue chair, and sofa to create an inviting living room display.\"",
+  "\"I need a table, lamp, blue chair, and sofa arranged like this for my future living room.\"",
+  "\"Build a proper living room with that table, lamp, blue chair, and sofa now.\""
+ ]
+}

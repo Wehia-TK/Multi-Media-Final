@@ -1,0 +1,217 @@
+set,goal,sentence,version_1_rules_correct,version_2_rules_correct,final_rules_correct,model_measured_with,with_model_correct,model_ms,model_rewrite,final_rules_result,with_model_result
+A,surround,I need three more chairs at that table please.,yes,yes,yes,version 1,yes,0,,OK: Added 3 chairs.,OK: Added 3 chairs.
+A,surround,Add at least three blue chairs to that dining table.,no,yes,yes,version 1,yes,2153,add 3 blue chairs in a row next to the sofa,OK: Added 3 chairs.,OK: Added 3 chairs.
+A,surround,Can I put three extra chairs on the table?,no,no,no,version 1,no,0,,NoSpace: There isn't enough free room for the chair on the table.,NoSpace: There isn't enough free room for the chair on the table.
+A,surround,"Hey editor, let's have three more chairs sitting at that table.",no,yes,yes,version 1,yes,3286,add a chair next to the table; add a chair next to the table; add a chair next to the table,OK: Added 3 chairs.,OK: Added chair 2. Added chair 3. Added chair 4.
+A,flip,"Put that table upside down, please!",yes,yes,yes,version 1,yes,0,,OK: Flipped table 1 upside down.,OK: Flipped table 1 upside down.
+A,flip,Flip the table over right now.,yes,yes,yes,version 1,yes,0,,OK: Flipped table 1 upside down.,OK: Flipped table 1 upside down.
+A,flip,Can you turn the table over?,yes,yes,yes,version 1,yes,0,,OK: Flipped table 1 upside down.,OK: Flipped table 1 upside down.
+A,flip,"Oh dear, make the table sit backwards.",no,no,no,version 1,no,1886,tip the table (on its side),"NotUnderstood: I didn't understand ""sit backwards |"".",OK: Tipped table 1 onto its side.
+A,tip,"""Lamp, please tilt over to lie on its side."",",no,yes,yes,version 1,yes,1865,tip the lamp (on its side),OK: Tipped lamp 1 onto its side.,OK: Tipped lamp 1 onto its side.
+A,tip,"""Please rotate the lamp ninety degrees so it rests on its side."",",no,yes,yes,version 1,no,0,,OK: Tipped lamp 1 onto its side.,OK: Turned lamp 1 90 degrees.
+A,tip,"""Help me turn the lamp down so it is lying sideways."",",no,yes,yes,version 1,yes,1821,tip the lamp (on its side),OK: Tipped lamp 1 onto its side.,OK: Tipped lamp 1 onto its side.
+A,tip,"""Ah, dear, please tip that lovely lamp over nicely onto its side!""",no,yes,yes,version 1,yes,2869,tip the lamp (on its side),OK: Tipped lamp 1 onto its side.,OK: Tipped lamp 1 onto its side.
+A,addplant,Put a plant next to the sofa.,yes,yes,yes,version 1,yes,0,,OK: Added plant 1.,OK: Added plant 1.
+A,addplant,I need one plant beside the sofa.,yes,yes,yes,version 1,yes,0,,OK: Added plant 1.,OK: Added plant 1.
+A,addplant,Add one plant near the sofa please.,yes,yes,yes,version 1,yes,0,,OK: Added plant 1.,OK: Added plant 1.
+A,addplant,Can you put a plant by the sofa?,yes,yes,yes,version 1,yes,0,,OK: Added plant 1.,OK: Added plant 1.
+A,color,"Change that red sofa to blue, please!",no,no,no,version 1,no,0,,MissingReference: There is no red sofa in the scene.,MissingReference: There is no red sofa in the scene.
+A,color,Make the sofa on the right red instead.,yes,yes,yes,version 1,yes,0,,OK: Coloured sofa 1 red.,OK: Coloured sofa 1 red.
+A,color,Please turn the sofa color into red now.,yes,yes,yes,version 1,yes,0,,OK: Coloured sofa 1 red.,OK: Coloured sofa 1 red.
+A,color,I want the big sofa next to the table red.,no,yes,yes,version 1,yes,2242,make the sofa red,OK: Coloured sofa 1 red.,OK: Coloured sofa 1 red.
+A,bigger,"Make that lamp on the table bigger, please!",yes,yes,yes,version 1,yes,0,,OK: Resized lamp 1.,OK: Resized lamp 1.
+A,bigger,I need to increase the size of the lamp on the table.,no,yes,yes,version 1,yes,2126,make the lamp bigger,OK: Resized lamp 1.,OK: Resized lamp 1.
+A,bigger,Can you make the big light on the table even bigger?,yes,yes,yes,version 1,yes,0,,OK: Resized lamp 1.,OK: Resized lamp 1.
+A,bigger,Please help me grow the lamp sitting on the table.,no,yes,yes,version 1,yes,1951,make the lamp bigger,OK: Resized lamp 1.,OK: Resized lamp 1.
+A,smaller,Can you make that sofa smaller?,yes,yes,yes,version 1,yes,0,,OK: Resized sofa 1.,OK: Resized sofa 1.
+A,smaller,Please shrink the sofa slightly.,yes,yes,yes,version 1,yes,0,,OK: Resized sofa 1.,OK: Resized sofa 1.
+A,smaller,Could you make the sofa smaller please?,yes,yes,yes,version 1,yes,0,,OK: Resized sofa 1.,OK: Resized sofa 1.
+A,smaller,I'd like to make the sofa smaller.,yes,yes,yes,version 1,yes,0,,OK: Resized sofa 1.,OK: Resized sofa 1.
+A,delete,Take away the chair.,yes,yes,yes,version 1,yes,0,,OK: Deleted chair 1.,OK: Deleted chair 1.
+A,delete,Remove that blue chair right there.,yes,yes,yes,version 1,yes,0,,OK: Deleted chair 1.,OK: Deleted chair 1.
+A,delete,Please delete the chair.,yes,yes,yes,version 1,yes,0,,OK: Deleted chair 1.,OK: Deleted chair 1.
+A,delete,Get rid of the chair please.,yes,yes,yes,version 1,yes,0,,OK: Deleted chair 1.,OK: Deleted chair 1.
+A,moveleft,"""Please move the sofa over to the left side!""",yes,yes,yes,version 1,yes,0,,OK: Moved sofa 1.,OK: Moved sofa 1.
+A,moveleft,"""Shift the sofa to the left next to the blue chair.""",yes,yes,yes,version 1,yes,0,,OK: Moved sofa 1.,OK: Moved sofa 1.
+A,moveleft,"""Can you move the sofa on the right to the left?""",yes,yes,yes,version 1,yes,0,,OK: Moved sofa 1.,OK: Moved sofa 1.
+A,moveleft,"""Hey, would you mind sliding that sofa over to the left please?""",yes,yes,yes,version 1,yes,0,,OK: Moved sofa 1.,OK: Moved sofa 1.
+A,swap,Swap that table and that sofa please!,yes,yes,yes,version 1,yes,0,,OK: Swapped table 1 and sofa 1.,OK: Swapped table 1 and sofa 1.
+A,swap,I need the table and the sofa to switch places.,no,yes,yes,version 1,yes,2094,swap the table and the sofa,OK: Swapped table 1 and sofa 1.,OK: Swapped table 1 and sofa 1.
+A,swap,Can you make the table and the sofa go to different sides?,no,no,no,version 1,no,3543,move the table to both sides of the sofa; move the sofa to both sides of the table,"NotUnderstood: I don't know how to make something ""different"". I can change colour, size, height, length, direction and place.",OK: Moved 2 tables to both sides of the sofa. Moved 2 sofas to both sides of the table.
+A,swap,"Hey, could you put the table and the sofa where they belong?",no,no,no,version 1,no,0,,OK: Moved table 1. Moved sofa 1.,OK: Moved table 1. Moved sofa 1.
+A,stack,Let me make three cubes stacked up on that table.,yes,yes,yes,version 1,yes,0,,OK: Added 3 cubes.,OK: Added 3 cubes.
+A,stack,I need you to build a three-cube stack directly on the table.,no,yes,yes,version 1,no,2438,add 3 cube OBJECTs on the table,OK: Added 3 cubes.,"NotUnderstood: I didn't understand ""objects on the table""."
+A,stack,Can you please build a stack of three blocks right there on the table?,yes,yes,yes,version 1,yes,0,,OK: Added 3 cubes.,OK: Added 3 cubes.
+A,stack,"Hello, dear, could you make a little tower of three cubes on the table?",no,yes,yes,version 1,no,2482,add 3 cube OBJECTs on the table,OK: Added 3 cubes.,"NotUnderstood: I didn't understand ""objects on the table""."
+A,replace,"""Swap the lamp with a vase on the table!""",no,yes,yes,version 1,no,2777,replace the lamp with a vase; add a vase on the table,OK: Replaced lamp 1 with vase 1.,OK: Replaced lamp 1 with vase 1. Added vase 2.
+A,replace,"""Replace the lamp on the table with a vase immediately.""",no,yes,yes,version 1,yes,3144,replace the lamp with a vase; move the vase to the right of the table,OK: Replaced lamp 1 with vase 1.,OK: Replaced lamp 1 with vase 1. Moved vase 1.
+A,replace,"""Please put a vase where the lamp is on the table.""",no,yes,yes,version 1,no,2929,put a vase on the table; move the vase to under the lamp,OK: Replaced lamp 1 with vase 1.,OK: Added vase 1.
+A,replace,"""My dear, could you take that lamp away and put a vase there?""",no,yes,yes,version 1,yes,2554,delete the lamp; add a vase on the table,OK: Deleted lamp 1. Added vase 1.,OK: Deleted lamp 1. Added vase 1.
+A,corner,I want to add one plant in that corner.,no,yes,yes,version 1,yes,2506,add a plant in the corner of the sofa,OK: Added plant 1.,OK: Added plant 1. Added sofa 2.
+A,corner,Let's place a single potted plant in an empty corner.,no,yes,yes,version 1,yes,2794,add 1 plant in the corner; move the plant to the corner,OK: Added plant 1.,OK: Added plant 1. Moved plant 1.
+A,corner,Could you please put one small plant into a corner?,yes,yes,yes,version 1,yes,0,,OK: Added plant 1.,OK: Added plant 1.
+A,corner,We need to add one green plant in a corner.,no,yes,yes,version 1,yes,2552,add 1 plant green in the corner of the sofa,OK: Added plant 1.,OK: Added plant 1. Added sofa 2.
+A,clear,"Take away all the table, lamp, chair, and sofa from here.",yes,yes,yes,version 1,yes,0,,OK: Deleted 1 table and 1 lamp and 1 chair and 1 sofa.,OK: Deleted 1 table and 1 lamp and 1 chair and 1 sofa.
+A,clear,"I want to remove every object including the table, lamp, blue chair, and sofa.",no,yes,yes,version 1,no,0,,OK: Cleared the scene.,"MissingReference: I'm not sure what ""it"" refers to. Name the object instead."
+A,clear,"Please delete the table, lamp, chair, and sofa completely from this room.",yes,yes,yes,version 1,yes,0,,OK: Deleted 1 table and 1 lamp and 1 chair and 1 sofa.,OK: Deleted 1 table and 1 lamp and 1 chair and 1 sofa.
+A,clear,"Let's get rid of the table with the lamp, the blue chair, and that sofa.",no,yes,yes,version 1,no,0,,OK: Deleted 1 table and 1 lamp and 1 chair and 1 sofa.,OK: Added table 2. Added lamp 2. Added chair 2. Added sofa 2.
+A,face,I want to turn the blue chair so it faces the sofa.,yes,yes,yes,version 1,yes,0,,OK: Turned chair 1 to face the sofa.,OK: Turned chair 1 to face the sofa.
+A,face,Rotate the blue chair ninety degrees to face the sofa.,no,yes,yes,version 1,no,2238,rotate the blue chair 90 degrees,OK: Turned chair 1 to face the sofa.,OK: Turned chair 1 90 degrees.
+A,face,Turn the blue chair around to look at the sofa.,no,yes,yes,version 1,yes,3727,rotate the blue chair 180 degrees; turn the blue chair to face the gray sofa,OK: Turned chair 1 to face the sofa.,OK: Turned chair 1 180 degrees. Turned chair 1 to face the sofa.
+A,face,Please make the blue chair point toward the sofa.,no,yes,yes,version 1,yes,2405,turn the chair to face the sofa,OK: Turned chair 1 to face the sofa.,OK: Turned chair 1 to face the sofa.
+A,book,Can we put one book lying on the table please?,yes,yes,yes,version 1,yes,0,,OK: Added book 1.,OK: Added book 1.
+A,book,I need to add one book lying on the table now.,yes,yes,yes,version 1,yes,0,,OK: Added book 1.,OK: Added book 1.
+A,book,Could you please add one book lying on the table?,yes,yes,yes,version 1,yes,0,,OK: Added book 1.,OK: Added book 1.
+A,book,Put one book lying on the table if you can.,yes,yes,yes,version 1,yes,0,,OK: Added book 1.,OK: Added book 1.
+A,dup,Please make a copy of the blue chair.,yes,yes,yes,version 1,yes,0,,OK: Copied chair 1.,OK: Copied chair 1.
+A,dup,I need to duplicate that blue chair right now.,yes,yes,yes,version 1,yes,0,,OK: Copied chair 1.,OK: Copied chair 1.
+A,dup,Can you please duplicate the blue chair for me?,yes,yes,yes,version 1,yes,0,,OK: Copied chair 1.,OK: Copied chair 1.
+A,dup,"Oh dear, could someone please make another one of that blue chair?",no,yes,yes,version 1,yes,2372,add a blue chair next to the sofa,OK: Copied chair 1.,OK: Added chair 2.
+A,livingroom,"I want more furniture like this lamp, chair, table, and sofa to fill the room.",no,no,no,version 1,yes,4400,add a lamp next to the sofa; add a chair next to the sofa; add a table next to the sofa; add a sofa next to the sofa,"NotUnderstood: I didn't understand ""furniture like this lamp | chair"".",OK: Added lamp 2. Added chair 2. Added table 2. Added sofa 2.
+A,livingroom,"Please add shelves, a bookcase, a rug, and curtains to finish the living space.",no,yes,yes,version 1,no,3948,add 2 shelf on both sides of the sofa; add 1 rug under the sofa; add 1 curtain behind the sofa,OK: Added 3 shelves. Added shelf 4. Added rug 1.,OK: Added 2 shelves on both sides of the sofa. Added rug 1.
+A,livingroom,"Can I add more sofa, table, chair, and lamp so the living room is full?",yes,yes,yes,version 1,yes,0,,OK: Added sofa 2. Added table 2. Added chair 2. Added lamp 2.,OK: Added sofa 2. Added table 2. Added chair 2. Added lamp 2.
+A,livingroom,"Let's get lots of chairs, tables, lamps, and sofas to make the living room complete.",no,yes,yes,version 1,yes,7865,add a chair next to the sofa; add a chair next to the sofa; add a chair next to the sofa; add a chair next to the sofa; add a table next to the sofa; add a table next to the sofa; add a lamp next to the sofa; add a sofa next to the sofa,OK: Added 8 chairs. Added 3 tables. Added 3 lamps. Added 3 sofas.,OK: Added chair 2. Added chair 3. Added chair 4. Added chair 5. Added table 2. Added table 3. Added lamp 2. Added sofa 2.
+B,surround,"""I need at least three more chairs added right to that table!""",no,no,no,version 2,yes,3976,add a chair right of the table; add a chair right of the table; add a chair right of the table,"NotUnderstood: I didn't understand ""added right to that table |"".",OK: Added chair 2. Added chair 3. Added chair 4.
+B,surround,"""Could you place several additional chairs around the table?""",yes,yes,yes,version 2,yes,0,,OK: Added 5 chairs.,OK: Added 5 chairs.
+B,surround,"""Please put more chairs down by the table, at least three.""",no,no,no,version 2,no,0,,"NotUnderstood: Say which object to add, for example ""a chair"".",ImpossiblePlacement: Objects can't float. Try placing it on something.
+B,surround,"""We require three extra chairs positioned immediately at the table.""",yes,yes,yes,version 2,yes,0,,OK: Added 3 chairs.,OK: Added 3 chairs.
+B,flip,"""Hey editor, turn that table upside down quickly!""",no,yes,yes,version 2,yes,0,,OK: Flipped table 1 upside down.,OK: Flipped table 1 upside down.
+B,flip,"""Rotate the table upside down so I can inspect it.""",no,no,yes,version 2,yes,2267,flip the table (upside down),OK: Flipped table 1 upside down.,OK: Flipped table 1 upside down.
+B,flip,"""Let's flip the table over to show its underside, please.""",yes,yes,yes,version 2,yes,0,,OK: Flipped table 1 upside down.,OK: Flipped table 1 upside down.
+B,flip,"""I need to rotate the table upside down for this shot.""",no,no,yes,version 2,yes,2361,flip the table (upside down),OK: Flipped table 1 upside down.,OK: Flipped table 1 upside down.
+B,tip,"Hey, I'm late! Just tip the lamp over, okay?",no,no,no,version 2,yes,2417,tip the lamp (on its side),"NotUnderstood: I didn't understand ""i'm late | tip the lamp"". Start with a verb such as add, move, flip or delete.",OK: Tipped lamp 1 onto its side.
+B,tip,Please rotate the lamp ninety degrees so it lies on its side.,no,yes,yes,version 2,yes,0,,OK: Tipped lamp 1 onto its side.,OK: Tipped lamp 1 onto its side.
+B,tip,Could you gently tip the lamp down until it's lying on its side?,yes,yes,yes,version 2,yes,0,,OK: Tipped lamp 1 onto its side.,OK: Tipped lamp 1 onto its side.
+B,tip,"Move the lamp to lie on its side by tipping it over, quickly.",no,no,no,version 2,yes,2280,tip the lamp (on its side),"NotUnderstood: I didn't understand ""by tipping it over |"".",OK: Tipped lamp 1 onto its side.
+B,addplant,Add one plant next to the sofa quickly!,yes,yes,yes,version 2,yes,0,,OK: Added plant 1.,OK: Added plant 1.
+B,addplant,Insert a plant adjacent to the sofa here.,yes,yes,yes,version 2,yes,0,,OK: Added plant 1.,OK: Added plant 1.
+B,addplant,Place a plant next to the sofa in the scene.,yes,yes,yes,version 2,yes,0,,OK: Added plant 1.,OK: Added plant 1.
+B,addplant,Let's position a plant right beside the sofa for the shot.,no,no,yes,version 2,yes,2182,add a plant next to the sofa,OK: Added plant 1.,OK: Added plant 1.
+B,color,"Hey editor, just turn that sofa red!",no,yes,yes,version 2,yes,0,,OK: Coloured sofa 1 red.,OK: Coloured sofa 1 red.
+B,color,Please make the object to our right red.,no,no,no,version 2,yes,1698,make the sofa red,"NotUnderstood: I didn't understand ""our right red |"".",OK: Coloured sofa 1 red.
+B,color,Change the furniture on the right to red.,no,no,no,version 2,yes,1730,make the sofa red,"NotUnderstood: I didn't understand ""red |"".",OK: Coloured sofa 1 red.
+B,color,Can we make that sofa over there red?,yes,yes,yes,version 2,yes,0,,OK: Coloured sofa 1 red.,OK: Coloured sofa 1 red.
+B,bigger,"""Hey, make that lamp bigger!"", ""You got it."", ""Wait a sec."", ""Okay."",",no,no,no,version 2,yes,1783,make the lamp big,"NotUnderstood: I didn't understand ""you got it | want a"". Start with a verb such as add, move, flip or delete.",OK: Resized lamp 1.
+B,bigger,"""I need to scale the lamp up in this scene."", ""Could we increase its dimensions?"", ""Adjust the scale of the object labeled lamp."", ""Please resize the lamp to accommodate better lighting."", ""Can you expand the lamp's size here?"", ""The lamp needs a size adjustment."""", """",""""",no,no,no,version 2,yes,2429,make the lamp bigger,"NotUnderstood: I didn't understand ""| adjust the scale of the object"".",OK: Resized lamp 1.
+B,bigger,"""Let's make that lamp bigger for this story."", ""Hmm, let's enlarge the lamp."", ""Could we adjust the lamp's size?"", ""Please scale up the lamp in the scene."", ""How about making the lamp larger now?"""", ""The lamp looks small, can you make it bigger?""]",no,no,no,version 2,yes,2571,make the lamp big,"NotUnderstood: I didn't understand ""for this story | hmm |"".",OK: Resized lamp 1.
+B,bigger,"""Hey editor, please scale up that lamp!""",no,yes,yes,version 2,yes,0,,OK: Resized lamp 1.,OK: Resized lamp 1.
+B,smaller,"""Hey editor, make that sofa smaller so we have more space!""",no,yes,yes,version 2,yes,0,,OK: Resized sofa 1.,OK: Resized sofa 1.
+B,smaller,"""Could you reduce the dimensions of the sofa in the scene?""",yes,yes,yes,version 2,yes,0,,OK: Resized sofa 1.,OK: Resized sofa 1.
+B,smaller,"""Please make the sofa a bit smaller for this shot.""",no,no,yes,version 2,yes,1881,make the sofa smaller,OK: Resized sofa 1.,OK: Resized sofa 1.
+B,smaller,"""Shut up, and just make that sofa smaller right now!""""",no,no,no,version 2,yes,1895,make the sofa smaller,"NotUnderstood: I didn't understand ""shut up | make that sofa"". Start with a verb such as add, move, flip or delete.",OK: Resized sofa 1.
+B,delete,Remove that blue chair to the left of the table.,yes,yes,yes,version 2,yes,0,,OK: Deleted chair 1.,OK: Deleted chair 1.
+B,delete,Take off the blue chair positioned to the left of the table.,no,no,yes,version 2,yes,1884,delete the chair,OK: Deleted chair 1.,OK: Deleted chair 1.
+B,delete,Delete the blue chair which is to the left of the table.,yes,yes,yes,version 2,yes,0,,OK: Deleted chair 1.,OK: Deleted chair 1.
+B,delete,Cut out the blue chair sitting to the left of the table.,no,no,yes,version 2,yes,1736,delete the chair,OK: Deleted chair 1.,OK: Deleted chair 1.
+B,moveleft,Move the sofa to the left!,yes,yes,yes,version 2,yes,0,,OK: Moved sofa 1.,OK: Moved sofa 1.
+B,moveleft,Shift the sofa over to the left.,yes,yes,yes,version 2,yes,0,,OK: Moved sofa 1.,OK: Moved sofa 1.
+B,moveleft,"Slide the sofa to the left, please.",yes,yes,yes,version 2,yes,0,,OK: Moved sofa 1.,OK: Moved sofa 1.
+B,moveleft,Take the sofa and move it to the left.,yes,yes,yes,version 2,yes,0,,OK: Moved sofa 1.,OK: Moved sofa 1.
+B,swap,Let's swap that table over there with this sofa right now.,yes,yes,yes,version 2,yes,0,,OK: Swapped table 1 and sofa 1.,OK: Swapped table 1 and sofa 1.
+B,swap,"Move this table to where the sofa is, and bring the sofa to the table.",no,no,no,version 2,yes,3202,move the table to the right of the sofa; move the sofa to the left of the table,"NotUnderstood: I didn't understand ""to where the sofa is |"".",OK: Moved table 1. Moved sofa 1.
+B,swap,"Place the table where the sofa sits, and put the sofa in its original spot.",no,no,no,version 2,no,3354,move the table to both sides of the sofa; move the sofa to the left of the table,"NotUnderstood: I didn't understand ""where the sofa sits | put"".",OK: Moved 2 tables to both sides of the sofa.
+B,swap,Exchange locations between that blue chair and that sofa so they're both under the lamp instead.,no,no,no,version 2,yes,3562,move the chair to under the lamp; move the sofa to under the lamp; swap the chair and the sofa,"NotUnderstood: I didn't understand ""so they're both under the lamp |"".",OK: Swapped chair 1 and sofa 1.
+B,stack,Build three cubes stacked up quickly.,yes,yes,yes,version 2,yes,0,,OK: Added 3 cubes.,OK: Added 3 cubes.
+B,stack,Construct a vertical stack of three cubes now.,yes,yes,yes,version 2,yes,0,,OK: Added 3 cubes.,OK: Added 3 cubes.
+B,stack,Please build me three cubes standing one on top of another.,no,no,yes,version 2,no,2639,add 3 cube OBJECTs stacked; stand the cube upright,OK: Added 3 cubes.,"MissingReference: There is no cube in the scene yet. Say ""add a cube"" first."
+B,stack,Create a stack consisting of exactly three cubes immediately.,no,no,yes,version 2,no,3081,add 3 cube OBJECTs scattered; move the OBJECT to both sides of the OBJECT,OK: Added 3 cubes.,ImpossiblePlacement: The sofa can't be on both sides of itself.
+B,replace,Teenager: Put the vase where the lamp is!,no,no,no,version 2,no,2264,move the vase to the position of the lamp,"NotUnderstood: I didn't understand ""where the lamp is |"".","MissingReference: There is no vase in the scene yet. Say ""add a vase"" first."
+B,replace,Engineer: Replace the lamp with a vase in its spot.,yes,yes,yes,version 2,yes,0,,OK: Replaced lamp 1 with vase 1.,OK: Replaced lamp 1 with vase 1.
+B,replace,Teacher: I want a vase instead of the lamp there.,no,no,yes,version 2,no,0,,OK: Replaced lamp 1 with vase 1.,OK: Added person 1. Added vase 1. Added lamp 2.
+B,replace,Director: Swap the lamp for a vase at that location.,no,no,no,version 2,yes,1981,replace the lamp with a vase,"NotUnderstood: I didn't understand ""at that location |"".",OK: Replaced lamp 1 with vase 1.
+B,corner,Add a plant in a corner!,yes,yes,yes,version 2,yes,0,,OK: Added plant 1.,OK: Added plant 1.
+B,corner,Place one plant in a corner.,yes,yes,yes,version 2,yes,0,,OK: Added plant 1.,OK: Added plant 1.
+B,corner,Can we put a plant in a corner?,yes,yes,yes,version 2,yes,0,,OK: Added plant 1.,OK: Added plant 1.
+B,corner,Put a plant in a corner.,yes,yes,yes,version 2,yes,0,,OK: Added plant 1.,OK: Added plant 1.
+B,clear,"Teenager: Just wipe out the table lamp, blue chair, and sofa.",no,no,no,version 2,no,0,,OK: Deleted 1 lamp and 1 chair and 1 sofa.,OK: Added person 1. Deleted 1 lamp and 1 chair and 1 sofa.
+B,clear,"Engineer: Remove every object including the table lamp, blue chair, and sofa.",no,no,yes,version 2,no,0,,OK: Cleared the scene.,"MissingReference: I'm not sure what ""it"" refers to. Name the object instead."
+B,clear,"Teacher: Delete all items like the table lamp, blue chair, and sofa.",no,no,no,version 2,no,2817,delete the table lamp; delete the blue chair; delete the sofa,"NotUnderstood: I didn't understand ""like the table lamp | blue chair"".",OK: Deleted lamp 1. Deleted chair 1. Deleted sofa 1.
+B,clear,"Director: Erase the scene's table lamp, blue chair, and sofa immediately.",no,no,no,version 2,no,0,,OK: Deleted 1 lamp and 1 chair and 1 sofa.,OK: Deleted 1 lamp and 1 chair and 1 sofa.
+B,face,Turn the blue chair to face the sofa!,yes,yes,yes,version 2,yes,0,,OK: Turned chair 1 to face the sofa.,OK: Turned chair 1 to face the sofa.
+B,face,Rotate that chair left until it faces the sofa.,no,no,yes,version 2,yes,2800,rotate the chair 90 degrees; turn the chair to face the sofa,OK: Turned chair 1 to face the sofa.,OK: Turned chair 1 90 degrees. Turned chair 1 to face the sofa.
+B,face,Swivel the chair so it's looking at the sofa.,no,no,yes,version 2,no,0,,OK: Turned chair 1 to face the sofa.,OK: Turned chair 1 90 degrees.
+B,face,Reorient the blue chair toward the sofa now.,yes,yes,yes,version 2,yes,0,,OK: Turned chair 1 to face the sofa.,OK: Turned chair 1 to face the sofa.
+B,book,"Add one book lying on that table, please!",yes,yes,yes,version 2,yes,0,,OK: Added book 1.,OK: Added book 1.
+B,book,Let's place a single book on the table.,yes,yes,yes,version 2,yes,0,,OK: Added book 1.,OK: Added book 1.
+B,book,Put a book down on the table now.,yes,yes,yes,version 2,yes,0,,OK: Added book 1.,OK: Added book 1.
+B,book,I need a book to lie on the table.,no,no,yes,version 2,yes,1970,add a book on the table,OK: Added book 1.,OK: Added book 1.
+B,dup,"Dude, I need a duplicate of that blue chair right now!",no,no,no,version 2,yes,2848,duplicate the chair,"NotUnderstood: Say which object to add, for example ""a chair"".",OK: Copied chair 1.
+B,dup,Could you please generate an exact replica of the chair?,yes,yes,yes,version 2,yes,0,,OK: Added chair 2.,OK: Added chair 2.
+B,dup,I'd like us to copy one more blue chair for our set.,no,no,no,version 2,yes,3090,duplicate the chair; make the chair blue,"NotUnderstood: I didn't understand ""us to copy one more blue chair"".",OK: Copied chair 1. Coloured chair 2 blue.
+B,dup,I require another instance of the blue chair in this scene immediately!,no,no,no,version 2,yes,3952,duplicate the blue chair; move the blue chair to the left of the sofa,"UnknownObject: I don't have an object called ""scene"". Say ""help"" for the list.",OK: Copied chair 1. Moved chair 2.
+B,livingroom,Let's add a TV to the empty wall space.,no,no,no,version 2,no,0,,"MissingReference: There is no wall in the scene yet. Say ""add a wall"" first.","MissingReference: There is no wall in the scene yet. Say ""add a wall"" first."
+B,livingroom,Also place a bookshelf near that blue chair.,no,no,no,version 2,no,0,,OK: Added shelf 1.,OK: Added shelf 1.
+B,livingroom,Put a coffee table in front of the sofa.,no,no,no,version 2,no,0,,OK: Added table 2.,OK: Added table 2.
+B,livingroom,Install a large floor lamp next to the table.,no,no,no,version 2,no,0,,OK: Added floor lamp 1.,OK: Added floor lamp 1.
+C,surround,"""Put at least three more chairs at the table, I'm waiting!""",no,no,no,final,yes,4071,add a chair next to the table; add a chair next to the table; add a chair next to the table,"NotUnderstood: I didn't understand ""i'm |"". Start with a verb such as add, move, flip or delete.",OK: Added chair 2. Added chair 3. Added chair 4.
+C,surround,"""I need to add several blue chairs around the table now.""",yes,yes,yes,final,yes,0,,OK: Added 5 chairs.,OK: Added 5 chairs.
+C,surround,"""Could you place a few more chairs on that table?""",no,no,no,final,no,0,,OK: Added 2 chairs.,OK: Added 2 chairs.
+C,surround,"""Add three additional chairs to the table setup immediately.""",yes,yes,yes,final,yes,0,,OK: Added 3 chairs.,OK: Added 3 chairs.
+C,flip,"""Turn that table upside down!""",yes,yes,yes,final,yes,0,,OK: Flipped table 1 upside down.,OK: Flipped table 1 upside down.
+C,flip,"""Please flip over the table right now."", ""Could you invert the table for us?"", ""I need to turn this table over."", ""Just rotate the table upside down!""]",yes,yes,yes,final,yes,0,,OK: Flipped table 1 upside down. Stood table 1 upright. Flipped table 1 upside down. Flipped table 1 upside down.,OK: Flipped table 1 upside down. Stood table 1 upright. Flipped table 1 upside down. Flipped table 1 upside down.
+C,flip,Flip the table upside down!,yes,yes,yes,final,yes,0,,OK: Flipped table 1 upside down.,OK: Flipped table 1 upside down.
+C,flip,Invert the table upside down.,yes,yes,yes,final,yes,0,,OK: Flipped table 1 upside down.,OK: Flipped table 1 upside down.
+C,tip,"""Put that lamp over on its side!""",yes,yes,yes,final,yes,0,,OK: Tipped lamp 1 onto its side.,OK: Tipped lamp 1 onto its side.
+C,tip,"""Please turn the lamp so it rests flat."".",no,no,no,final,no,2483,rotate the lamp 90 degrees;,"NotUnderstood: Say how to change it, for example ""red"", ""bigger"" or ""upside down"".",OK: Turned lamp 1 90 degrees.
+C,tip,"""Can I make the lamp lie on its side?"".",no,no,no,final,yes,2050,tip the lamp on its side,"NotUnderstood: I don't know how to make something ""lie"". I can change colour, size, height, length, direction and place.",OK: Tipped lamp 1 onto its side.
+C,tip,"""Toss the lamp onto its side, please.""",yes,yes,no,final,yes,2056,tip the lamp on its side,"NotUnderstood: I didn't understand ""onto its side |"".",OK: Tipped lamp 1 onto its side.
+C,addplant,Put a plant next to that sofa right now!,yes,yes,yes,final,yes,0,,OK: Added plant 1.,OK: Added plant 1.
+C,addplant,I'd like to add a plant beside the sofa.,yes,yes,yes,final,yes,0,,OK: Added plant 1.,OK: Added plant 1.
+C,addplant,Could we place a plant near the sofa please?,yes,yes,yes,final,yes,0,,OK: Added plant 1.,OK: Added plant 1.
+C,addplant,Add a plant right by the sofa.,yes,yes,yes,final,yes,0,,OK: Added plant 1.,OK: Added plant 1.
+C,color,"""Make that sofa red, damn it!""",no,no,no,final,yes,1907,make the sofa red,"NotUnderstood: I didn't understand ""damn it |"". Start with a verb such as add, move, flip or delete.",OK: Coloured sofa 1 red.
+C,color,"""Let's make the sofa a warm red color."",""""",no,no,no,final,yes,1830,make the sofa red,"UnknownObject: I don't have an object called ""warm"". Say ""help"" for the list.",OK: Coloured sofa 1 red.
+C,color,"""Please turn the sofa to red for me."",""""",yes,yes,yes,final,yes,0,,OK: Coloured sofa 1 red.,OK: Coloured sofa 1 red.
+C,color,"""Red paint on the sofa now, please.""",no,no,no,final,yes,1751,make the sofa red,"NotUnderstood: Say which object to add, for example ""a chair"".",OK: Coloured sofa 1 red.
+C,bigger,"Make the lamp bigger, please.",yes,yes,yes,final,yes,0,,OK: Resized lamp 1.,OK: Resized lamp 1.
+C,bigger,Please make the lamp slightly larger.,yes,yes,yes,final,yes,0,,OK: Resized lamp 1.,OK: Resized lamp 1.
+C,bigger,Could you just increase the lamp's size?,yes,yes,yes,final,yes,0,,OK: Resized lamp 1.,OK: Resized lamp 1.
+C,bigger,Raise the lamp up; I want it bigger.,no,no,no,final,yes,2360,move the lamp up; make the lamp bigger,"NotUnderstood: I didn't understand ""raise the lamp up | i want"". Start with a verb such as add, move, flip or delete.",OK: Resized lamp 1.
+C,smaller,"""I need that sofa reduced in size right now!""",no,no,no,final,yes,1785,make the sofa small,"NotUnderstood: I didn't understand ""|"".",OK: Resized sofa 1.
+C,smaller,"""Please make the sofa slightly smaller for this exhibit.""",yes,yes,yes,final,yes,0,,OK: Resized sofa 1.,OK: Resized sofa 1.
+C,smaller,"""Could you shrink the sofa down to fit better?""",no,no,no,final,yes,1793,make the sofa smaller,"NotUnderstood: Say how much, for example ""by 2"" or ""to 150 percent"".",OK: Resized sofa 1.
+C,smaller,"""Make the sofa a bit smaller so it fits.""",yes,yes,yes,final,yes,0,,OK: Resized sofa 1.,OK: Resized sofa 1.
+C,delete,Take out the chair.,yes,yes,yes,final,yes,0,,OK: Deleted chair 1.,OK: Deleted chair 1.
+C,delete,Remove the blue chair.,yes,yes,yes,final,yes,0,,OK: Deleted chair 1.,OK: Deleted chair 1.
+C,delete,Please delete the blue chair.,yes,yes,yes,final,yes,0,,OK: Deleted chair 1.,OK: Deleted chair 1.
+C,delete,Get rid of the chair.,yes,yes,yes,final,yes,0,,OK: Deleted chair 1.,OK: Deleted chair 1.
+C,moveleft,"""Move that sofa to the left, damn it!""",no,no,no,final,yes,2018,move the sofa to the left,"NotUnderstood: I didn't understand ""damn it |"". Start with a verb such as add, move, flip or delete.",OK: Moved sofa 1.
+C,moveleft,"""Please shift the sofa so it sits on the left side.""",no,no,no,final,yes,2321,move the sofa to the left of the table,"NotUnderstood: Say where to move it, for example ""next to the sofa"" or ""2 metres left"".",OK: Moved sofa 1.
+C,moveleft,"""Could you move the sofa over to the left?"" ""Can you please move the sofa to the left?""",no,no,no,final,no,0,,NoSpace: The table is in the way.,NoSpace: The table is in the way.
+C,moveleft,"""I need to move the sofa to the left for assembly.""",no,no,no,final,yes,2015,move the sofa to the left,"NotUnderstood: I didn't understand ""for assemble |"".",OK: Moved sofa 1.
+C,swap,"""Swap the table and sofa!""",yes,yes,yes,final,yes,0,,OK: Swapped table 1 and sofa 1.,OK: Swapped table 1 and sofa 1.
+C,swap,"""Put the table where the sofa is now!""",no,no,no,final,yes,2248,move the table to the right of the sofa,"NotUnderstood: I didn't understand ""where the sofa is |"".",OK: Moved table 1.
+C,swap,"""I need to move the table to the sofa's spot!""",yes,yes,yes,final,yes,0,,OK: Moved table 1.,OK: Moved table 1.
+C,swap,"""Exchange positions between that table and sofa right now!""",no,yes,yes,final,yes,0,,OK: Swapped table 1 and sofa 1.,OK: Swapped table 1 and sofa 1.
+C,stack,Stop wasting time and just make a stack of three cubes!,yes,yes,yes,final,yes,0,,OK: Added shop 1. Added 3 cubes.,OK: Added shop 1. Added 3 cubes.
+C,stack,We need to construct a neat stack of three cubes now.,no,no,no,final,yes,1948,add 3 cubes stacked,"NotUnderstood: Say which object to add, for example ""a chair"".",OK: Added 3 cubes.
+C,stack,Please create a stack of three cubes before the class starts.,no,no,no,final,no,2339,add 3 cubes in front of the sofa,"UnknownObject: I don't have an object called ""starts"". Did you mean stairs?",OK: Added 3 cubes.
+C,stack,Get busy building that exact stack of three cubes right away.,no,no,no,final,no,4552,add a cube to the right of the sofa; add a cube to the right of the first cube; add a cube to the right of the second cube,"NotUnderstood: I didn't understand ""that exact stack of three cubes right"".",OK: Added cube 1. Added cube 2. Added cube 3.
+C,replace,Swap that lamp with a vase right now.,yes,yes,yes,final,yes,0,,OK: Replaced lamp 1 with vase 1.,OK: Replaced lamp 1 with vase 1.
+C,replace,Let's have a vase take the place of the lamp there.,no,no,no,final,yes,1918,replace the lamp with a vase,"NotUnderstood: I didn't understand ""the place of the lamp |"".",OK: Replaced lamp 1 with vase 1.
+C,replace,Could you put a vase in where the lamp is?,no,no,no,final,no,0,,ImpossiblePlacement: Nothing can rest on the lamp.,ImpossiblePlacement: Nothing can rest on the lamp.
+C,replace,Replace the lamp on the table with a vase instead.,no,yes,yes,final,yes,0,,OK: Replaced lamp 1 with vase 1.,OK: Replaced lamp 1 with vase 1.
+C,corner,"Hey editor, add a plant in a corner.",no,yes,yes,final,yes,0,,OK: Added plant 1.,OK: Added plant 1.
+C,corner,Put a plant in a corner for display.,yes,yes,yes,final,yes,0,,OK: Added plant 1.,OK: Added plant 1.
+C,corner,Please add a plant in a corner to our scene.,yes,yes,yes,final,yes,0,,OK: Added plant 1.,OK: Added plant 1.
+C,corner,Add one plant in a corner to the layout.,yes,yes,yes,final,yes,0,,OK: Added plant 1.,OK: Added plant 1.
+C,clear,"""Remove the lamp, table, blue chair, and sofa immediately!""",yes,yes,yes,final,yes,0,,OK: Deleted 1 lamp and 1 table and 1 chair and 1 sofa.,OK: Deleted 1 lamp and 1 table and 1 chair and 1 sofa.
+C,clear,"""Delete the lamp, table, blue chair, and sofa so we can display new artifacts.""",yes,yes,yes,final,yes,0,,OK: Deleted 1 lamp and 1 table and 1 chair and 1 sofa.,OK: Deleted 1 lamp and 1 table and 1 chair and 1 sofa.
+C,clear,"""Please erase the lamp, table, blue chair, and sofa to start fresh practice sessions.""",no,no,no,final,yes,2974,delete the lamp; delete the table; delete the blue chair; delete the sofa,"NotUnderstood: I didn't understand ""to start fresh practice sessions |"".",OK: Deleted lamp 1. Deleted table 1. Deleted chair 1. Deleted sofa 1.
+C,clear,"""Take down the lamp, table, blue chair, and sofa right now so I can rebuild.""",yes,yes,yes,final,yes,0,,OK: Deleted 1 lamp and 1 table and 1 chair and 1 sofa.,OK: Deleted 1 lamp and 1 table and 1 chair and 1 sofa.
+C,face,Turn the blue chair to face the sofa.,yes,yes,yes,final,yes,0,,OK: Turned chair 1 to face the sofa.,OK: Turned chair 1 to face the sofa.
+C,face,Rotate the blue chair so it faces the sofa.,yes,yes,yes,final,yes,0,,OK: Turned chair 1 to face the sofa.,OK: Turned chair 1 to face the sofa.
+C,face,Please turn the blue chair toward the sofa.,yes,yes,yes,final,yes,0,,OK: Turned chair 1 to face the sofa.,OK: Turned chair 1 to face the sofa.
+C,face,Spin the blue chair until it faces the sofa.,yes,yes,yes,final,yes,0,,OK: Turned chair 1 to face the sofa.,OK: Turned chair 1 to face the sofa.
+C,book,"""Add a book on that table quickly!""",yes,yes,yes,final,yes,0,,OK: Added book 1.,OK: Added book 1.
+C,book,"""Please put a book upon the table there.""",yes,yes,yes,final,yes,0,,OK: Added book 1.,OK: Added book 1.
+C,book,"""Can we place a book on the table?""",yes,yes,yes,final,yes,0,,OK: Added book 1.,OK: Added book 1.
+C,book,"""Let's add a book sitting on the table.""",yes,yes,yes,final,yes,0,,OK: Added book 1.,OK: Added book 1.
+C,dup,"Copy that chair, hurry up!",no,no,no,final,yes,1583,duplicate the chair,"NotUnderstood: I didn't understand ""hurry up |"". Start with a verb such as add, move, flip or delete.",OK: Copied chair 1.
+C,dup,Could I have another one of this chair?,no,no,no,final,yes,2012,add a chair next to the sofa,"NotUnderstood: I didn't understand ""of this chair"".",OK: Added chair 2.
+C,dup,I'd like to duplicate that chair.,yes,yes,yes,final,yes,0,,OK: Copied chair 1.,OK: Copied chair 1.
+C,dup,Duplicate the blue chair for me.,yes,yes,yes,final,yes,0,,OK: Copied chair 1.,OK: Copied chair 1.
+C,livingroom,"""Put that table, lamp, blue chair, and sofa together so I can game immediately!""",no,no,no,final,no,0,,OK: Moved table 1. Added lamp 2. Added chair 2. Added sofa 2.,OK: Moved table 1. Added lamp 2. Added chair 2. Added sofa 2.
+C,livingroom,"""Arrange the table, lamp, blue chair, and sofa to create an inviting living room display.""",no,no,no,final,no,6516,make the table brown; make the lamp yellow; move the blue chair to the left of the table; move the gray sofa to the right of the table; add a rug under the table; add a plant in front of the sofa; turn on the lights,"NotUnderstood: I didn't understand ""to create an inviting living room display"".",OK: Coloured table 1 brown. Coloured lamp 1 yellow. Moved chair 1. Moved sofa 1. Added rug 1. Added plant 1. Lights on.
+C,livingroom,"""I need a table, lamp, blue chair, and sofa arranged like this for my future living room.""",no,no,no,final,no,4973,add a brown table; add a yellow lamp on the table; add a blue chair to the left of the table; add a gray sofa to the right of the table,"UnknownObject: I don't have an object called ""future"". Say ""help"" for the list.",OK: Added table 2. Added lamp 2.
+C,livingroom,"""Build a proper living room with that table, lamp, blue chair, and sofa now.""",yes,yes,yes,final,yes,0,,OK: Built a living room with 9 objects. Table 2 was already part of it. Lamp 2 was already part of it. Added chair 2. Sofa 2 was already part of it.,OK: Built a living room with 9 objects. Table 2 was already part of it. Lamp 2 was already part of it. Added chair 2. Sofa 2 was already part of it.

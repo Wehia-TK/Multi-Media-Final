@@ -1,0 +1,110 @@
+{
+ "surround": [
+  "\"I need at least three more chairs added right to that table!\"",
+  "\"Could you place several additional chairs around the table?\"",
+  "\"Please put more chairs down by the table, at least three.\"",
+  "\"We require three extra chairs positioned immediately at the table.\""
+ ],
+ "flip": [
+  "\"Hey editor, turn that table upside down quickly!\"",
+  "\"Rotate the table upside down so I can inspect it.\"",
+  "\"Let's flip the table over to show its underside, please.\"",
+  "\"I need to rotate the table upside down for this shot.\""
+ ],
+ "tip": [
+  "Hey, I'm late! Just tip the lamp over, okay?",
+  "Please rotate the lamp ninety degrees so it lies on its side.",
+  "Could you gently tip the lamp down until it's lying on its side?",
+  "Move the lamp to lie on its side by tipping it over, quickly."
+ ],
+ "addplant": [
+  "Add one plant next to the sofa quickly!",
+  "Insert a plant adjacent to the sofa here.",
+  "Place a plant next to the sofa in the scene.",
+  "Let's position a plant right beside the sofa for the shot."
+ ],
+ "color": [
+  "Hey editor, just turn that sofa red!",
+  "Please make the object to our right red.",
+  "Change the furniture on the right to red.",
+  "Can we make that sofa over there red?"
+ ],
+ "bigger": [
+  "\"Hey, make that lamp bigger!\", \"You got it.\", \"Wait a sec.\", \"Okay.\",",
+  "\"I need to scale the lamp up in this scene.\", \"Could we increase its dimensions?\", \"Adjust the scale of the object labeled lamp.\", \"Please resize the lamp to accommodate better lighting.\", \"Can you expand the lamp's size here?\", \"The lamp needs a size adjustment.\"\", \"\",\"\"",
+  "\"Let's make that lamp bigger for this story.\", \"Hmm, let's enlarge the lamp.\", \"Could we adjust the lamp's size?\", \"Please scale up the lamp in the scene.\", \"How about making the lamp larger now?\"\", \"The lamp looks small, can you make it bigger?\"]",
+  "\"Hey editor, please scale up that lamp!\""
+ ],
+ "smaller": [
+  "\"Hey editor, make that sofa smaller so we have more space!\"",
+  "\"Could you reduce the dimensions of the sofa in the scene?\"",
+  "\"Please make the sofa a bit smaller for this shot.\"",
+  "\"Shut up, and just make that sofa smaller right now!\"\""
+ ],
+ "delete": [
+  "Remove that blue chair to the left of the table.",
+  "Take off the blue chair positioned to the left of the table.",
+  "Delete the blue chair which is to the left of the table.",
+  "Cut out the blue chair sitting to the left of the table."
+ ],
+ "moveleft": [
+  "Move the sofa to the left!",
+  "Shift the sofa over to the left.",
+  "Slide the sofa to the left, please.",
+  "Take the sofa and move it to the left."
+ ],
+ "swap": [
+  "Let's swap that table over there with this sofa right now.",
+  "Move this table to where the sofa is, and bring the sofa to the table.",
+  "Place the table where the sofa sits, and put the sofa in its original spot.",
+  "Exchange locations between that blue chair and that sofa so they're both under the lamp instead."
+ ],
+ "stack": [
+  "Build three cubes stacked up quickly.",
+  "Construct a vertical stack of three cubes now.",
+  "Please build me three cubes standing one on top of another.",
+  "Create a stack consisting of exactly three cubes immediately."
+ ],
+ "replace": [
+  "Teenager: Put the vase where the lamp is!",
+  "Engineer: Replace the lamp with a vase in its spot.",
+  "Teacher: I want a vase instead of the lamp there.",
+  "Director: Swap the lamp for a vase at that location."
+ ],
+ "corner": [
+  "Add a plant in a corner!",
+  "Place one plant in a corner.",
+  "Can we put a plant in a corner?",
+  "Put a plant in a corner."
+ ],
+ "clear": [
+  "Teenager: Just wipe out the table lamp, blue chair, and sofa.",
+  "Engineer: Remove every object including the table lamp, blue chair, and sofa.",
+  "Teacher: Delete all items like the table lamp, blue chair, and sofa.",
+  "Director: Erase the scene's table lamp, blue chair, and sofa immediately."
+ ],
+ "face": [
+  "Turn the blue chair to face the sofa!",
+  "Rotate that chair left until it faces the sofa.",
+  "Swivel the chair so it's looking at the sofa.",
+  "Reorient the blue chair toward the sofa now."
+ ],
+ "book": [
+  "Add one book lying on that table, please!",
+  "Let's place a single book on the table.",
+  "Put a book down on the table now.",
+  "I need a book to lie on the table."
+ ],
+ "dup": [
+  "Dude, I need a duplicate of that blue chair right now!",
+  "Could you please generate an exact replica of the chair?",
+  "I'd like us to copy one more blue chair for our set.",
+  "I require another instance of the blue chair in this scene immediately!"
+ ],
+ "livingroom": [
+  "Let's add a TV to the empty wall space.",
+  "Also place a bookshelf near that blue chair.",
+  "Put a coffee table in front of the sofa.",
+  "Install a large floor lamp next to the table."
+ ]
+}

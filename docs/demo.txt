@@ -1,0 +1,254 @@
+# Regenerates the report's screenshots: SceneSpeak.exe -demo docs\demo.txt
+@quality 1
+@wait 2
+@shot images/start.png
+make it morning
+build a city
+@look 24 28
+@wait 3
+@shot images/city.png
+@wait 4
+@fps city day
+make it night
+@look 6 9
+@zoom 32
+@wait 3
+@shot images/city_night.png
+@wait 4
+@fps city night
+let it rain
+@wait 4
+@shot images/city_rain.png
+@wait 4
+@fps city night rain
+clear the scene
+clear sky
+make it sunset
+build an intersection
+@look 25 12
+@wait 3
+@shot images/intersection.png
+clear the scene
+make it day
+add a table with a lamp and a vase on it
+surround the table with chairs
+@look 25 18
+@zoom 6
+@wait 3
+@shot images/surround.png
+flip the table
+@wait 2
+@shot images/flip.png
+clear the scene
+make it sunset
+make a living room
+@look 65 16
+@wait 3
+@shot images/living_room.png
+@wait 4
+@fps living room
+clear the scene
+make a campsite
+@look 15 10
+@zoom 9
+@wait 3
+@shot images/campsite.png
+@wait 4
+@fps campsite
+clear the scene
+make it morning
+make a park
+add a pond behind the bench
+@look 15 11
+@zoom 12
+@wait 3
+@shot images/park.png
+@wait 4
+@fps park
+clear the scene
+clear sky
+make it morning
+add a table
+surround the table with chairs
+make the ground wood
+@look 30 14
+@zoom 5
+@wait 6
+@shot images/effects_on.png
+@effect shadows off
+@wait 1
+@shot images/shadows_off.png
+@effect shadows on
+@effect ao off
+@wait 1
+@shot images/ao_off.png
+@effect ao on
+clear the scene
+make it sunset
+add foggy weather
+add three trees in a row
+@look 0 8
+@zoom 11
+@wait 5
+@shot images/volumetric_on.png
+@effect light off
+@wait 1
+@shot images/volumetric_off.png
+@effect light on
+clear the scene
+clear sky
+make it day
+add a table and 2 chairs
+add a unicorn on the table
+delete the chair
+put a car on the table
+put 30 cubes on the table
+@wait 1
+@shot images/errors.png
+clear the scene
+@look 160 32
+add a table and a sofa
+@baseline on
+put a lamp on the sofa
+add a chair to the left of the table
+add a plant to the left of the table
+put a book on the table
+put a cup on the table
+@shot images/baseline.png
+@baseline off
+clear the scene
+add a table and a sofa
+put a lamp on the sofa
+add a chair to the left of the table
+add a plant to the left of the table
+put a book on the table
+put a cup on the table
+@shot images/solver.png
+clear the scene
+make it day
+make it snow
+build a winter scene
+@look -20 11
+@wait 8
+@shot images/winter.png
+clear the scene
+clear sky
+make it morning
+add a long main road
+add a building with 6 floors
+move and rotate that building and duplicate it on both sides of the main road having a walkway up to each building with streetlights on each side of the walkway
+@look 72 24
+@zoom 50
+@wait 5
+@shot images/combined.png
+show me everything from above
+@wait 3
+@shot images/from_above.png
+clear the scene
+add a road
+add another road crossing it
+add a shop on each corner
+put traffic lights at the intersection
+make it night
+@look 26 30
+@zoom 36
+@wait 8
+@shot images/junction.png
+@wait 4
+@fps junction night
+clear the scene
+make it morning
+build a farm
+@look 20 16
+@wait 5
+@shot images/farm.png
+clear the scene
+make it sunset
+build a town
+@wait 3
+@walk in
+@wait 8
+@shot images/walking.png
+@wait 4
+@fps walking in the town
+@walk off
+@guide on
+@wait 2
+@shot images/guide.png
+@guide off
+clear the scene
+clear sky
+make it morning
+Create a city with multiple buildings and roads and traffic lights and maybe even street lights
+organize the city more and make the buildings walkways and make the building doors face the street
+make the road longer and make the buildings on both sides of the street not in front of the road and make the buildings face the road like the door of the building face the road
+@look 24 34
+@zoom 66
+@wait 3
+@shot images/user_city.png
+clear the scene
+clear sky
+make it day
+add a street
+make the road 60 meters long
+make the road 4 lanes wide
+add bike lanes to the road
+add three buildings along the street
+add 6 cars on the road
+add a bus on the road
+@look 24 34
+@zoom 40
+@wait 3
+@shot images/lanes.png
+@choose building 2
+@lift building 2 -7
+@wait 1
+@shot images/by_hand.png
+clear the scene
+make it morning
+add a lake
+add a waterfall behind the lake
+put a pirate ship on the lake
+add a castle on a hill to the left of the lake
+@look 4 14
+@zoom 82
+@wait 5
+@shot images/lake.png
+clear the scene
+make it sunset
+build a kingdom
+@look 24 24
+@wait 5
+@shot images/kingdom.png
+@wait 3
+@fps kingdom
+clear the scene
+make it day
+build a city with 100 buildings with cars and stuff
+@look 24 34
+@wait 8
+@shot images/big_city.png
+@wait 4
+@fps 100 buildings
+@walk in
+@wait 5
+@fps walking among 100 buildings
+@walk off
+clear the scene
+@look 24 28
+@wait 12
+build a city
+@quality 0
+@wait 5
+@wait 4
+@fps city low
+@quality 1
+@wait 5
+@wait 4
+@fps city medium
+@quality 2
+@wait 5
+@wait 4
+@fps city high
+@shot images/city_high.png
+@quit

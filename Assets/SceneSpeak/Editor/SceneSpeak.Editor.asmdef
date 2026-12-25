@@ -1,0 +1,1 @@
+{ "name": "SceneSpeak.Editor", "references": ["SceneSpeak.Core", "SceneSpeak.App", "Unity.RenderPipelines.Universal.Runtime", "Unity.RenderPipelines.Core.Runtime"], "includePlatforms": ["Editor"] }

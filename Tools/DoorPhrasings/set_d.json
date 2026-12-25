@@ -1,0 +1,74 @@
+{
+ "allface": [
+  "\"Hey editor, please rotate House 1 through House 4 so all front doors face the road!\"",
+  "\"Turn House 1 to House 4 such that their facing directions align perfectly with the road.\"",
+  "\"Can you make sure House 1, House 2, House 3, and House 4 all look at the road?\"",
+  "\"Please rotate Houses 1 through 4 individually until every front door is oriented toward the road.\""
+ ],
+ "oneface": [
+  "\"Hey, rotate house one so its front door faces the road quick!\"",
+  "\"Please align house one's entrance to face directly toward the road.\"",
+  "\"Can you turn house one around so the door looks at the road?\"",
+  "\"Rotate house one until its front door points straight at the road.\""
+ ],
+ "walkways": [
+  "I need a walkway from the road to house one.",
+  "Create a path connecting the road with house two.",
+  "Add a walkway linking the road to house three.",
+  "Construct a bridge from the road to house four."
+ ],
+ "tidy": [
+  "Hey editor, line houses 1 through 4 straight along the road so doors face it.",
+  "Align houses 1, 2, 3, and 4 perpendicular to the road with entrances facing outward.",
+  "Please make houses 1 through 4 parallel to the road so their doors look neat.",
+  "Reorient houses 1, 2, 3, and 4 along the road axis so all doors face the street."
+ ],
+ "sides": [
+  "Put houses two and three on one side, put house one and four on the other side.",
+  "Place houses one through three north of the road, and four south of it.",
+  "Stack houses two and four on one side, with houses one and three on the opposite side.",
+  "Align houses three and four along the right shoulder, and put houses one and two on the left."
+ ],
+ "longer": [
+  "\"Hey! Please make the road longer so I don't have to run faster!\"",
+  "\"Extend the length of that road segment for efficiency in our simulation model.\"",
+  "\"Could you please make the road longer so we can fit more cars on it?\"",
+  "\"Please increase the length of the road prop to frame up a better driving sequence.\""
+ ],
+ "bushes": [
+  "\"Put a bush next to the front door of house 1 on both sides!\"",
+  "\"Add two bushes flanking the entrance of house 1 immediately, please.\"",
+  "\"Please place one bush beside each side of the front door of house 1.\"",
+  "\"I need foliage positioned at either side of the front door of house 1 now.\""
+ ],
+ "atdoor": [
+  "Put a person directly in front of House 1's door.",
+  "Place an individual right before the entrance of House 1.",
+  "Have someone stand immediately in front of House 1's doorway.",
+  "Position a figure right at the front of House 1's door."
+ ],
+ "around": [
+  "\"Turn house one around half a turn since its door is facing the wrong way!\"",
+  "\"Rotate house number one by ninety degrees so the front faces the road correctly.\"",
+  "\"Please spin house one half a turn because the door isn't on the right side anymore.\"",
+  "\"I need house one rotated exactly half a turn to align the entrance properly.\""
+ ],
+ "mutual": [
+  "Hey, I need house one and house two turned so their doors face each other!",
+  "Rotate house one and house two until the doorways meet.",
+  "Please rotate houses one and two to make their doors face one another.",
+  "Let's pivot house one and house two so the doors are facing each other."
+ ],
+ "away": [
+  "House one through four: turn doors away from the road now!",
+  "Rotate houses one to four so their doors face the opposite way.",
+  "Please have the front doors of house one through four face outwards.",
+  "Swing houses one, two, three, and four around until doors back from road."
+ ],
+ "carface": [
+  "Hey man, turn that car so it faces house one!",
+  "Rotate the vehicle to face house one precisely.",
+  "Oh please, just make the car face house one!",
+  "Please orient the car toward house one for this scene."
+ ]
+}

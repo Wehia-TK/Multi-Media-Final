@@ -1,0 +1,1 @@
+{ "name": "SceneSpeak.App", "rootNamespace": "SceneSpeak.App", "references": ["SceneSpeak.Core", "Unity.InputSystem", "Unity.RenderPipelines.Universal.Runtime", "Unity.RenderPipelines.Core.Runtime"], "autoReferenced": true }

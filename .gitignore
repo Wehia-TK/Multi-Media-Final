@@ -112,3 +112,6 @@ InitTestScene*.unity*
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# Too large for GitHub (190 MB). Tools/SpeechHelper/get-whisper.ps1 downloads it.
+/[Aa]ssets/StreamingAssets/Whisper/*.bin

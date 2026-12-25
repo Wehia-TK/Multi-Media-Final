@@ -1,0 +1,74 @@
+{
+ "allface": [
+  "Rotate all four houses so their front doors face the road.",
+  "Please turn house one through four so their doors point to the road.",
+  "Make sure houses one, two, three, and four have fronts facing the road.",
+  "Align the front of all four houses toward the road."
+ ],
+ "oneface": [
+  "Turn House One so its front door faces the road.",
+  "House One, make the front door face the road please.",
+  "Rotate House One until the front door points at the road.",
+  "Face House One's front door towards the road now."
+ ],
+ "walkways": [
+  "Add a path from the road to house one, two, three, and four.",
+  "Make a walkway going from the street to house one, two, three, and four.",
+  "Create paths leading from the road to house one, house two, house three, and house four.",
+  "Build a path starting at the road and reaching house one, house two, house three, and house four."
+ ],
+ "tidy": [
+  "Please align all four houses exactly along the road with their doors facing it.",
+  "Can you make house one, two, three, and four stand straight next to the road pointing at us?",
+  "Move the four houses so they are perfectly neat by the road with doors toward the street.",
+  "Line up house one through four right on the road so their doors all face outward neatly."
+ ],
+ "sides": [
+  "\"Move house 1 and 3 to one side of the road, and house 2 and 4 to the other.\" \"Architecture student\"",
+  "\"Please arrange houses 1 through 4 so two are on this side of the road and two on that side.\" \"Grandmother\"",
+  "\"Place houses 1 and 3 on one side of the road, putting houses 2 and 4 on the opposite side.\" \"Video game designer\"",
+  "\"Set house 1 and 3 beside the road here, but put house 2 and 4 over there by the other side.\" \"Taxi driver\""
+ ],
+ "longer": [
+  "Extend the road to reach further out.",
+  "Make the road longer for us to drive on.",
+  "Increase the length of the road in the village.",
+  "Please make the road longer so it goes straighter."
+ ],
+ "bushes": [
+  "\"Put a bush on both sides of House 1's front door.\",",
+  "\"I need bushes planted next to the doors of House 1.\",",
+  "\"Add vegetation flanking the entrance of House 1.\",",
+  "\"Place a bush on each side of House 1's front door.\""
+ ],
+ "atdoor": [
+  "\"Put a person in front of door house one.\" (Architecture student)",
+  "\"Place a person right before the door of house one.\" (Grandmother)",
+  "\"Add a person positioned exactly in front of house one's door.\" (Video game designer)",
+  "\"Station a person directly ahead of house one's door.\" (Taxi driver)"
+ ],
+ "around": [
+  "Rotate house 1 around by half a turn so the door faces correctly.",
+  "Please rotate house 1 around by half a turn because the door is on the wrong side.",
+  "Turn house 1 around by half a turn to fix its door orientation in the scene.",
+  "Rotate house 1 around by half a turn so the car and road alignment looks right."
+ ],
+ "mutual": [
+  "Turn House One and House Two so their doors face each other.",
+  "Please rotate House One and House Two until their doors look at one another.",
+  "I need House One and House Two positioned so their doors are directly opposite.",
+  "Rotate House One and House Two to point their doors straight at each other."
+ ],
+ "away": [
+  "Turn house one, two, three, and four so their doors face away from the road.",
+  "Rotate houses one through four to make sure their doors point away from the road.",
+  "Set the orientation of all four houses so their doors do not face the road.",
+  "Point the doors of house one, two, three, and four away from the road."
+ ],
+ "carface": [
+  "\"Rotate the car to face house one,\" said an architecture student.",
+  "\"Please turn the car so it faces house one,\" said a grandmother using a computer for the first time.",
+  "\"Set the car's direction towards house one,\" said a video game designer.",
+  "\"Point the car at house one,\" said a taxi driver."
+ ]
+}
